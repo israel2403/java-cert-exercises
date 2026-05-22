@@ -1,0 +1,60 @@
+# ==========================================
+# Maven Build Tool
+# ==========================================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+build.log
+.mvn/timing.properties
+.mvn/wrapper/.maven-wrapper.jar
+
+# ==========================================
+# Java Compiled Source
+# ==========================================
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.crash
+
+# ==========================================
+# IntelliJ IDEA
+# ==========================================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ==========================================
+# Eclipse IDE
+# ==========================================
+.metadata/
+.classpath
+.project
+.settings/
+*.launch
+bin/
+
+# ==========================================
+# VS Code
+# ==========================================
+.vscode/
+
+# ==========================================
+# Operating System Files
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
